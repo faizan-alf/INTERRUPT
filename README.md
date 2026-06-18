@@ -30,7 +30,7 @@ This project demonstrates using a PIC18F4580 microcontroller to control eight re
 
 ## ⚡ Circuit Diagram
 
-![image alt]()
+![image alt](https://github.com/faizan-alf/INTERRUPT/blob/a5878f77fb3ede6ad20bed659ee4b5347e48237e/INTERRUPT.png)
 
 ---
 
