@@ -58,6 +58,13 @@ In this project:
 
 ## 🧑‍💻 Code
 
+# Interrupt Handling in PIC (XC8)
+
+This example demonstrates how to use an external interrupt (**INT0**) in a PIC microcontroller using XC8.
+
+## Code
+
+```c
 #include <xc.h>
 
 void delay();
@@ -91,9 +98,8 @@ void delay() {
         }
     }
 }
+```
 
-
----
 
 ## ▶️ Steps to Use & Test
 
